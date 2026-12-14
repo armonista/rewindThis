@@ -1,0 +1,708 @@
+{
+  "train": 20000,
+  "test": 5000,
+  "epochs": 17,
+  "labels": [
+    "Healthy",
+    "Speech",
+    "Translation",
+    "Memory",
+    "Planner",
+    "Tool call",
+    "Execution"
+  ],
+  "train_counts": [
+    3971,
+    2619,
+    2638,
+    2691,
+    2652,
+    2711,
+    2718
+  ],
+  "episodes": 70000,
+  "calendar": {
+    "auc": 0.9369993664700994,
+    "detection": 0.8896,
+    "false_positive": 0.5204498977505112,
+    "positive_count": 4022,
+    "majority": {
+      "accuracy": 0.1956,
+      "macro_f1": 0.04674281890742245,
+      "matrix": [
+        [
+          978,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          668,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          691,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          660,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          671,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          663,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          669,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "linear": {
+      "accuracy": 0.819,
+      "macro_f1": 0.8209315931380772,
+      "matrix": [
+        [
+          648,
+          54,
+          54,
+          55,
+          48,
+          56,
+          63
+        ],
+        [
+          4,
+          605,
+          14,
+          19,
+          6,
+          7,
+          13
+        ],
+        [
+          4,
+          27,
+          611,
+          17,
+          15,
+          9,
+          8
+        ],
+        [
+          18,
+          23,
+          9,
+          569,
+          18,
+          13,
+          10
+        ],
+        [
+          17,
+          21,
+          16,
+          12,
+          572,
+          19,
+          14
+        ],
+        [
+          19,
+          20,
+          19,
+          26,
+          35,
+          533,
+          11
+        ],
+        [
+          31,
+          15,
+          15,
+          15,
+          17,
+          19,
+          557
+        ]
+      ]
+    },
+    "mlp": {
+      "accuracy": 0.807,
+      "macro_f1": 0.8089940232416054,
+      "matrix": [
+        [
+          623,
+          58,
+          54,
+          53,
+          64,
+          59,
+          67
+        ],
+        [
+          2,
+          597,
+          16,
+          23,
+          11,
+          7,
+          12
+        ],
+        [
+          4,
+          28,
+          597,
+          24,
+          18,
+          8,
+          12
+        ],
+        [
+          20,
+          24,
+          7,
+          569,
+          21,
+          8,
+          11
+        ],
+        [
+          12,
+          23,
+          21,
+          14,
+          569,
+          19,
+          13
+        ],
+        [
+          14,
+          24,
+          19,
+          27,
+          38,
+          532,
+          9
+        ],
+        [
+          35,
+          19,
+          14,
+          18,
+          21,
+          14,
+          548
+        ]
+      ]
+    }
+  },
+  "weak": {
+    "auc": 0.8724016884639594,
+    "detection": 0.8532,
+    "false_positive": 0.5204498977505112,
+    "positive_count": 4022,
+    "majority": {
+      "accuracy": 0.1956,
+      "macro_f1": 0.04674281890742245,
+      "matrix": [
+        [
+          978,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          668,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          691,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          660,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          671,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          663,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          669,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "linear": {
+      "accuracy": 0.5354,
+      "macro_f1": 0.5287343390308974,
+      "matrix": [
+        [
+          648,
+          54,
+          54,
+          55,
+          48,
+          56,
+          63
+        ],
+        [
+          33,
+          380,
+          92,
+          73,
+          42,
+          20,
+          28
+        ],
+        [
+          46,
+          66,
+          359,
+          76,
+          64,
+          45,
+          35
+        ],
+        [
+          70,
+          44,
+          31,
+          337,
+          86,
+          53,
+          39
+        ],
+        [
+          85,
+          46,
+          47,
+          38,
+          342,
+          65,
+          48
+        ],
+        [
+          102,
+          39,
+          41,
+          54,
+          65,
+          295,
+          67
+        ],
+        [
+          188,
+          24,
+          38,
+          33,
+          36,
+          34,
+          316
+        ]
+      ]
+    },
+    "mlp": {
+      "accuracy": 0.5296,
+      "macro_f1": 0.5237225069811872,
+      "matrix": [
+        [
+          623,
+          58,
+          54,
+          53,
+          64,
+          59,
+          67
+        ],
+        [
+          32,
+          378,
+          95,
+          73,
+          40,
+          20,
+          30
+        ],
+        [
+          39,
+          64,
+          366,
+          80,
+          66,
+          44,
+          32
+        ],
+        [
+          71,
+          44,
+          30,
+          335,
+          90,
+          46,
+          44
+        ],
+        [
+          80,
+          46,
+          42,
+          39,
+          347,
+          68,
+          49
+        ],
+        [
+          108,
+          41,
+          44,
+          50,
+          68,
+          283,
+          69
+        ],
+        [
+          182,
+          28,
+          36,
+          29,
+          45,
+          33,
+          316
+        ]
+      ]
+    }
+  },
+  "policy": [
+    {
+      "budget": 3,
+      "strategy": "Random",
+      "trials": 3000,
+      "accuracy": 0.33567,
+      "resolved": 0.08667,
+      "cost": 2.25133
+    },
+    {
+      "budget": 3,
+      "strategy": "Cheapest",
+      "trials": 3000,
+      "accuracy": 0.32167,
+      "resolved": 0.16667,
+      "cost": 2.0
+    },
+    {
+      "budget": 3,
+      "strategy": "Bisect",
+      "trials": 3000,
+      "accuracy": 0.338,
+      "resolved": 0.0,
+      "cost": 2.0
+    },
+    {
+      "budget": 3,
+      "strategy": "Q-learning",
+      "trials": 3000,
+      "accuracy": 0.32167,
+      "resolved": 0.16667,
+      "cost": 2.0
+    },
+    {
+      "budget": 4,
+      "strategy": "Random",
+      "trials": 3000,
+      "accuracy": 0.46033,
+      "resolved": 0.16367,
+      "cost": 3.681
+    },
+    {
+      "budget": 4,
+      "strategy": "Cheapest",
+      "trials": 3000,
+      "accuracy": 0.48967,
+      "resolved": 0.16667,
+      "cost": 3.66667
+    },
+    {
+      "budget": 4,
+      "strategy": "Bisect",
+      "trials": 3000,
+      "accuracy": 0.66567,
+      "resolved": 0.33333,
+      "cost": 4.0
+    },
+    {
+      "budget": 4,
+      "strategy": "Q-learning",
+      "trials": 3000,
+      "accuracy": 0.66567,
+      "resolved": 0.33333,
+      "cost": 4.0
+    },
+    {
+      "budget": 5,
+      "strategy": "Random",
+      "trials": 3000,
+      "accuracy": 0.53733,
+      "resolved": 0.265,
+      "cost": 4.235
+    },
+    {
+      "budget": 5,
+      "strategy": "Cheapest",
+      "trials": 3000,
+      "accuracy": 0.49467,
+      "resolved": 0.16667,
+      "cost": 3.66667
+    },
+    {
+      "budget": 5,
+      "strategy": "Bisect",
+      "trials": 3000,
+      "accuracy": 0.65967,
+      "resolved": 0.33333,
+      "cost": 4.0
+    },
+    {
+      "budget": 5,
+      "strategy": "Q-learning",
+      "trials": 3000,
+      "accuracy": 0.67367,
+      "resolved": 0.33333,
+      "cost": 4.5
+    },
+    {
+      "budget": 6,
+      "strategy": "Random",
+      "trials": 3000,
+      "accuracy": 0.628,
+      "resolved": 0.38133,
+      "cost": 5.08333
+    },
+    {
+      "budget": 6,
+      "strategy": "Cheapest",
+      "trials": 3000,
+      "accuracy": 0.665,
+      "resolved": 0.33333,
+      "cost": 4.66667
+    },
+    {
+      "budget": 6,
+      "strategy": "Bisect",
+      "trials": 3000,
+      "accuracy": 0.663,
+      "resolved": 0.33333,
+      "cost": 5.0
+    },
+    {
+      "budget": 6,
+      "strategy": "Q-learning",
+      "trials": 3000,
+      "accuracy": 0.665,
+      "resolved": 0.33333,
+      "cost": 4.0
+    },
+    {
+      "budget": 7,
+      "strategy": "Random",
+      "trials": 3000,
+      "accuracy": 0.714,
+      "resolved": 0.50033,
+      "cost": 5.76067
+    },
+    {
+      "budget": 7,
+      "strategy": "Cheapest",
+      "trials": 3000,
+      "accuracy": 0.82633,
+      "resolved": 0.66667,
+      "cost": 5.66667
+    },
+    {
+      "budget": 7,
+      "strategy": "Bisect",
+      "trials": 3000,
+      "accuracy": 0.84267,
+      "resolved": 0.66667,
+      "cost": 6.0
+    },
+    {
+      "budget": 7,
+      "strategy": "Q-learning",
+      "trials": 3000,
+      "accuracy": 0.82633,
+      "resolved": 0.66667,
+      "cost": 5.0
+    },
+    {
+      "budget": 8,
+      "strategy": "Random",
+      "trials": 3000,
+      "accuracy": 0.80567,
+      "resolved": 0.64733,
+      "cost": 6.40967
+    },
+    {
+      "budget": 8,
+      "strategy": "Cheapest",
+      "trials": 3000,
+      "accuracy": 0.83633,
+      "resolved": 0.66667,
+      "cost": 5.66667
+    },
+    {
+      "budget": 8,
+      "strategy": "Bisect",
+      "trials": 3000,
+      "accuracy": 1.0,
+      "resolved": 1.0,
+      "cost": 6.66667
+    },
+    {
+      "budget": 8,
+      "strategy": "Q-learning",
+      "trials": 3000,
+      "accuracy": 1.0,
+      "resolved": 1.0,
+      "cost": 6.33333
+    },
+    {
+      "budget": 9,
+      "strategy": "Random",
+      "trials": 3000,
+      "accuracy": 0.88167,
+      "resolved": 0.77733,
+      "cost": 6.90167
+    },
+    {
+      "budget": 9,
+      "strategy": "Cheapest",
+      "trials": 3000,
+      "accuracy": 0.829,
+      "resolved": 0.66667,
+      "cost": 5.66667
+    },
+    {
+      "budget": 9,
+      "strategy": "Bisect",
+      "trials": 3000,
+      "accuracy": 1.0,
+      "resolved": 1.0,
+      "cost": 6.66667
+    },
+    {
+      "budget": 9,
+      "strategy": "Q-learning",
+      "trials": 3000,
+      "accuracy": 1.0,
+      "resolved": 1.0,
+      "cost": 6.33333
+    },
+    {
+      "budget": 10,
+      "strategy": "Random",
+      "trials": 3000,
+      "accuracy": 0.90633,
+      "resolved": 0.806,
+      "cost": 7.03333
+    },
+    {
+      "budget": 10,
+      "strategy": "Cheapest",
+      "trials": 3000,
+      "accuracy": 1.0,
+      "resolved": 1.0,
+      "cost": 7.0
+    },
+    {
+      "budget": 10,
+      "strategy": "Bisect",
+      "trials": 3000,
+      "accuracy": 1.0,
+      "resolved": 1.0,
+      "cost": 6.66667
+    },
+    {
+      "budget": 10,
+      "strategy": "Q-learning",
+      "trials": 3000,
+      "accuracy": 1.0,
+      "resolved": 1.0,
+      "cost": 6.33333
+    }
+  ]
+}
